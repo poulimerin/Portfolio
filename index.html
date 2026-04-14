@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  
+<!-- NAVBAR -->
+<header>
+  <h2 class="logo">PouliMerin<span>.</span></h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#work">Project</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="role">FrontEnd Developer</p>
+    <h1>Hi, I'm <span>PouliMerin</span><br> From Tamil Nadu</h1>
+     <button class="cv-btn">Download CV</button>
+  </div>
+  <div class="hero-img">
+     <img src="profile.avif" alt="">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+<div class="about-text">
+    <h2>About Me</h2>
+<p>I am a motivated Front-End Developer with a strong foundation in HTML, CSS, Javascript, React. As a fresher, i am passionate about creating responsive and user-friendly web interfaces. I am eager to learn new technologies, improve my skills, an contribute to real-world projects while buillding effecient and visually appealing website.</p>
+    <div class="tabs">
+      <button class="tab active" onclick="showTab('skills', this)">Skills</button>
+      <button class="tab" onclick="showTab('education', this)">Education</button>
+      <button class="tab" onclick="showTab('certificate', this)">Certificate</button>
+    </div>
+
+    <div id="skills" class="tab-content show">
+          <div class="skill-container">
+
+        <div class="skill-box">
+        <img src="html-5.png" alt="">
+        <p>HTML5</p>
+        </div>
+
+        <div class="skill-box">
+        <img src="css-3.png" alt="">
+        <p>CSS3</p>
+        </div>
+
+        <div class="skill-box">
+        <img src="js.png" alt="">
+        <p>JavaScript</p>
+        </div>
+
+        <div class="skill-box">
+        <img src="programing.png" alt="">
+        <p>React</p>
+        </div>
+
+        <div class="skill-box">
+        <img src="typescript.png" alt="">
+        <p>TypeScript</p>
+        </div>
+
+        <div class="skill-box">
+        <img src="bootstrap.png" alt="">
+        <p>Bootstrap</p>
+        </div>
+
+        <div class="skill-box">
+        <img src="social.png" alt="">
+        <p>Git</p>
+        </div>
+
+        <div class="skill-box">
+        <img src="github-logo.png" alt="">
+        <p>GitHub</p>
+        </div>
+    </div>
+    </div>
+
+    <div id="education" class="tab-content">
+      <p>Bachelor of Commerce (Information Technology)</p>
+      <p>Government Art's and Science College - Gudalur</p>
+      <p>2022 - 2025</p>
+    </div>
+
+    <div id="certificate" class="tab-content">
+      <p>MERN Stack Certification</p>
+      <p>Elevate Academy, Coimbatore</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="work" class="work">
+  <h2>My Projects</h2>
+
+  <div class="work-grid">
+
+    <div class="work-card">
+      <img src="https://static.vecteezy.com/system/resources/previews/023/373/742/large_2x/cheerful-business-lady-working-on-laptop-in-office-asian-happy-beautiful-businesswoman-in-formal-suit-work-in-workplace-attractive-female-employee-office-worker-smile-photo.jpg">
+      <div class="overlay">
+        <h3>Portfolio Website</h3>
+        <ul>
+          <li>Responsive design</li>
+          <li>Smooth navigation</li>
+          <li>Projects showcase</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="work-card">
+      <img src="e-commerce.jpeg" alt="">
+      <div class="overlay">
+        <h3>E-Commerce Website</h3>
+        <ul>
+          <li>Product listing</li>
+          <li>Add to cart</li>
+          <li>React components</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="work-card">
+      <img src="form.jpeg" alt="">
+      <div class="overlay">
+        <h3>Form Validation</h3>
+        <ul>
+          <li>Email validation</li>
+          <li>Password checks</li>
+          <li>Error messages</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="contact-line">
+ <section class="contact" id="contact">
+  <h2>Contact me</h2>
+  <div class="contact-container">
+
+    <!-- LEFT SIDE -->
+    <div class="contact-left">
+      <p><i class="fa-solid fa-user"></i> PouliMerin P</p>
+      <p>
+        <i class="fa-solid fa-paper-plane"></i>
+        <a href="mailto:merin2054@gmail.com">merin2054@gmail.com</a>
+      </p>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="contact-right">
+      <p>Open to Opportunities | Let's connect</p>
+
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/poulimerin" class="icon">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a href="https://github.com/merin-fe-dev" class="icon">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="mailto:merin2054@gmail.com" class="icon">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+function showTab(tabId, btn) {
+  document.querySelectorAll(".tab-content").forEach(tab => tab.classList.remove("show"));
+  document.querySelectorAll(".tab").forEach(tab => tab.classList.remove("active"));
+
+  document.getElementById(tabId).classList.add("show");
+  btn.classList.add("active");
+}
+</script>
+
+</body>
+</html>
